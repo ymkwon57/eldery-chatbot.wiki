@@ -33,3 +33,6 @@ pip install -r requirement.txt
 ```
 $ python main.py
 ```
+
+# Server
+AWS에 deploy되어 있으므로 따로 설치할 필요 없습니다.
